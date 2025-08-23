@@ -73,4 +73,4 @@ Contract Address:
 ST2E2J1ZYC7QS1B3QZK7G6RBVPB1N0TJ7SFFBPQ8S.NFTStakingContract
 
 Screenshot:
-![alt text](image.png)
+<img width="1919" height="830" alt="image" src="https://github.com/user-attachments/assets/e174bdf7-2605-44e3-a1c6-5b51d94fe623" />
